@@ -68,7 +68,7 @@
   "actions": {
     // Quick add button on product cards, shortened version of add to cart
     "add": "Add",
-    "add_to_cart": "Add to cart",
+    "add_to_cart": "Add to bag",
     // Success message shown after adding item to cart
     "added": "Added",
     // Button to apply discount code to cart
@@ -83,7 +83,7 @@
     "close": "Close",
     "open": "Open",
     // Continue shopping link on the cart page which takes the user back to a collection page
-    "continue_shopping": "Continue shopping",
+    "continue_shopping": "Continue browsing",
     "enter_password": "Enter password",
     "log_in_html": "Have an account? <a href=\"{{ link }}\">Log in</a> to check out faster.",
     "log_in": "Sign in",
@@ -125,13 +125,13 @@
       "email": "Email",
       "phone": "Phone",
       "comment": "Comment",
-      "post_success": "Thanks for contacting us. We'll get back to you as soon as possible.",
+      "post_success": "Thanks for getting in touch! We'll get back to you as soon as possible.",
       "error_heading": "Please adjust the following:"
     },
     "email_signup": {
       "label": "Email",
       "placeholder": "Email address",
-      "success": "Thanks for subscribing!"
+      "success": "You're in! Welcome to the Ridgeway community."
     },
     "filter": "Filter",
     "load_video": "Load video: {{ description }}",
@@ -169,9 +169,9 @@
     "account_profile": "Profile",
     "blog_details_separator": "|",
     "cart_estimated_total": "Estimated total",
-    "cart_title": "Cart",
+    "cart_title": "Your bag",
     "cart_subtotal": "Subtotal",
-    "cart_total": "Cart total",
+    "cart_total": "Bag total",
     "checkout": "Check out",
     "collection_placeholder": "Collection title",
     "discount_code": "Discount code",
@@ -224,7 +224,7 @@
     "pickup_available_in": "Pickup available, {{ pickup_time }}",
     "pickup_not_available": "Pickup currently not available",
     "pickup_ready_in": "{{ pickup_time }}",
-    "powered_by": "This shop will be powered by",
+    "powered_by": "Ridgeway — proudly powered by",
     "price": "Price",
     "price_compare_at": "Compare at price",
     "price_from": "From {{ price }}",
@@ -269,17 +269,17 @@
     "variant": "Variant",
     "variant_total": "Variant total",
     "view_cart": "View cart",
-    "your_cart": "Your cart",
+    "your_cart": "Your bag",
     "items_added_to_cart": {
-      "one": "1 item added to cart",
-      "other": "{{ count }} items added to cart"
+      "one": "1 item added to your bag",
+      "other": "{{ count }} items added to your bag"
     },
     // Button to go from search preview to full search results page
     "search_results_view_all": "View all",
     "search_results_view_all_button": "View all",
     // Label for customer's note to seller during checkout
     "seller_note": "Special instructions",
-    "shipping_policy": "Shipping calculated at checkout.",
+    "shipping_policy": "Shipping to Australia calculated at checkout. Free over $75 AUD.",
     "shipping_policy_html": "<a href=\"{{ link }}\">Shipping</a> calculated at checkout.",
     "store_owner_link_html": "Are you the store owner? <a href=\"{{ link }}\">Log in here</a>",
     "taxes_at_checkout_shipping_at_checkout_with_policy_html": "Taxes, discounts and <a href=\"{{ link }}\">shipping</a> calculated at checkout.",
@@ -302,7 +302,7 @@
     "each_abbreviation": "ea",
     "price_at": "at",
     "price_range": "Price range",
-    "your_cart_is_empty": "Your cart is empty",
+    "your_cart_is_empty": "Your cart is empty — time to discover something you'll love",
     "product_count": "Product count",
     "errors": "Errors",
     "wrong_password": "Wrong password",
@@ -352,9 +352,9 @@
   },
   "products": {
     "product": {
-      "add_to_cart": "Add to cart",
+      "add_to_cart": "Add to bag",
       "adding_to_cart": "Adding...",
-      "added_to_cart": "Added to cart",
+      "added_to_cart": "Added to bag",
       "add_to_cart_error": "Error adding to cart",
       "quantity_error_max": "This item has a maximum of {{ maximum }}",
       "sold_out": "Sold out",

@@ -1,0 +1,108 @@
+/*
+ * Ridgeway — Custom theme styles
+ * Clean, minimal, airy aesthetic for the Australian market
+ * Premium comfort footwear for Australia
+ */
+
+/* ─── Typography refinements ─────────────────────────────────────── */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  letter-spacing: 0.01em;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  letter-spacing: -0.01em;
+}
+
+/* ─── Airy spacing & layout ──────────────────────────────────────── */
+.section {
+  --section-spacing-unit: 1.25;
+}
+
+/* ─── Announcement bar ───────────────────────────────────────────── */
+.announcement-bar {
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+}
+
+/* ─── Button refinements ─────────────────────────────────────────── */
+.button,
+button[type="submit"] {
+  letter-spacing: 0.05em;
+  transition: all 0.25s ease;
+}
+
+/* ─── Product cards — clean minimal style ───────────────────────── */
+.product-card,
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-2px);
+}
+
+/* ─── Footer ─────────────────────────────────────────────────────── */
+.footer-content {
+  border-top: 1px solid var(--color-border);
+}
+
+/* ─── Scrollbar — minimal style ─────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(61, 61, 56, 0.25);
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(61, 61, 56, 0.45);
+}
+
+/* ─── Focus styles — accessible but minimal ─────────────────────── */
+:focus-visible {
+  outline: 2px solid #6b8c72;
+  outline-offset: 3px;
+}
+
+/* ─── Links ──────────────────────────────────────────────────────── */
+a {
+  transition: opacity 0.2s ease;
+}
+
+a:hover {
+  opacity: 0.75;
+}
+
+/* ─── Price display ──────────────────────────────────────────────── */
+.price--sale .price__current {
+  color: #6b8c72;
+}
+
+/* ─── Trust/USP badges ───────────────────────────────────────────── */
+.breeze-usp-bar {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  background-color: #e6ede8;
+  color: #3d3d38;
+  flex-wrap: wrap;
+}
+
+.breeze-usp-bar__item {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
