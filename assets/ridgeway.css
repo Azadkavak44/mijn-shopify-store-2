@@ -1,8 +1,11 @@
 /*
- * Ridgeway — Custom theme styles
- * Clean, minimal, airy aesthetic for the Australian market
- * Premium comfort footwear for Australia
+ * Ridgeway — Custom Theme Styles
+ * Premium comfort footwear for Australian men
+ * Clean, minimal, airy aesthetic inspired by wearbreeze.co
  */
+
+/* ─── Google Fonts ───────────────────────────────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,400&display=swap');
 
 /* ─── Typography refinements ─────────────────────────────────────── */
 body {
@@ -23,29 +26,179 @@ h1, h2, h3, h4, h5, h6 {
 /* ─── Announcement bar ───────────────────────────────────────────── */
 .announcement-bar {
   font-size: 0.75rem;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.1em;
+  text-transform: none;
+}
+
+/* ─── USP Bar ────────────────────────────────────────────────────── */
+.ridgeway-usp-bar {
+  display: flex;
+  gap: 0;
+  justify-content: center;
+  align-items: stretch;
+  background-color: #F5F2EE;
+  border-bottom: 1px solid #E8E2D9;
+  padding: 0;
+  width: 100%;
+}
+
+.ridgeway-usp-bar__inner {
+  display: flex;
+  gap: 0;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  width: 100%;
+  max-width: var(--page-width, 1200px);
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.ridgeway-usp-bar__item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  font-size: 0.75rem;
+  font-family: var(--font-body--family, 'DM Sans', sans-serif);
+  letter-spacing: 0.05em;
+  color: #4A4A45;
+  border-right: 1px solid #E8E2D9;
+  white-space: nowrap;
+}
+
+.ridgeway-usp-bar__item:last-child {
+  border-right: none;
+}
+
+.ridgeway-usp-bar__icon {
+  font-style: normal;
+  font-size: 1rem;
+  line-height: 1;
+  flex-shrink: 0;
 }
 
 /* ─── Button refinements ─────────────────────────────────────────── */
 .button,
-button[type="submit"] {
+button[type="submit"],
+.btn {
   letter-spacing: 0.05em;
-  transition: all 0.25s ease;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.button:hover,
+button[type="submit"]:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(26, 26, 26, 0.15);
+}
+
+.button:active,
+button[type="submit"]:active {
+  transform: translateY(0);
+  box-shadow: none;
 }
 
 /* ─── Product cards — clean minimal style ───────────────────────── */
 .product-card,
 .card {
   transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 2px;
 }
 
 .product-card:hover {
-  transform: translateY(-2px);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(26, 26, 26, 0.08);
+}
+
+.product-card__media,
+.card__media {
+  overflow: hidden;
+  border-radius: 2px;
+}
+
+.product-card__media img,
+.card__media img {
+  transition: transform 0.5s ease;
+}
+
+.product-card:hover .product-card__media img,
+.product-card:hover .card__media img {
+  transform: scale(1.03);
+}
+
+/* ─── Hero section ───────────────────────────────────────────────── */
+.hero {
+  position: relative;
+}
+
+.hero .section-heading,
+.hero h1,
+.hero h2 {
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+  line-height: 1.15;
+}
+
+/* ─── Collection cards ───────────────────────────────────────────── */
+.collection-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 2px;
+}
+
+.collection-card img {
+  transition: transform 0.5s ease;
+}
+
+.collection-card:hover img {
+  transform: scale(1.04);
+}
+
+/* ─── Section headings ───────────────────────────────────────────── */
+.section__heading {
+  font-family: var(--font-heading--family, 'Libre Baskerville', serif);
+  letter-spacing: -0.02em;
 }
 
 /* ─── Footer ─────────────────────────────────────────────────────── */
 .footer-content {
-  border-top: 1px solid var(--color-border);
+  border-top: 1px solid var(--color-border, #E8E2D9);
+}
+
+.footer__nav-column-heading {
+  font-size: 0.6875rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #1A1A1A;
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+
+.footer__nav-column-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer__nav-column-list li {
+  margin-bottom: 0.5rem;
+}
+
+.footer__nav-column-list a {
+  font-size: 0.875rem;
+  color: #4A4A45;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer__nav-column-list a:hover {
+  color: #1A1A1A;
+  opacity: 1;
+}
+
+/* ─── Marquee / ticker ───────────────────────────────────────────── */
+marquee-component {
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
 }
 
 /* ─── Scrollbar — minimal style ─────────────────────────────────── */
@@ -69,7 +222,7 @@ button[type="submit"] {
 
 /* ─── Focus styles — accessible but minimal ─────────────────────── */
 :focus-visible {
-  outline: 2px solid #6b8c72;
+  outline: 2px solid #3D3D38;
   outline-offset: 3px;
 }
 
@@ -84,25 +237,73 @@ a:hover {
 
 /* ─── Price display ──────────────────────────────────────────────── */
 .price--sale .price__current {
-  color: #6b8c72;
+  color: #7A6A5A;
 }
 
-/* ─── Trust/USP badges ───────────────────────────────────────────── */
-.breeze-usp-bar {
-  display: flex;
-  gap: 2rem;
-  justify-content: center;
-  align-items: center;
-  padding: 0.75rem 1rem;
-  font-size: 0.75rem;
-  letter-spacing: 0.06em;
-  background-color: #e6ede8;
-  color: #3d3d38;
-  flex-wrap: wrap;
+/* ─── Dividers — hairline style ──────────────────────────────────── */
+.divider,
+hr {
+  border: none;
+  border-top: 1px solid #E8E2D9;
+  margin: 0;
 }
 
-.breeze-usp-bar__item {
-  display: flex;
-  align-items: center;
-  gap: 0.4rem;
+/* ─── Form inputs ────────────────────────────────────────────────── */
+input[type="email"],
+input[type="text"],
+input[type="search"],
+textarea {
+  font-family: var(--font-body--family, 'DM Sans', sans-serif);
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+input[type="email"]:focus,
+input[type="text"]:focus,
+input[type="search"]:focus,
+textarea:focus {
+  outline: none;
+  border-color: #1A1A1A;
+}
+
+/* ─── Media with content section ────────────────────────────────── */
+.media-with-content {
+  gap: 4rem;
+}
+
+/* ─── Mobile responsive ──────────────────────────────────────────── */
+@media screen and (max-width: 749px) {
+  .ridgeway-usp-bar__inner {
+    padding: 0 1rem;
+    justify-content: flex-start;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .ridgeway-usp-bar__inner::-webkit-scrollbar {
+    display: none;
+  }
+
+  .ridgeway-usp-bar__item {
+    padding: 0.625rem 1rem;
+    flex-shrink: 0;
+    font-size: 0.6875rem;
+  }
+
+  .hero .section-heading,
+  .hero h1,
+  .hero h2 {
+    font-size: clamp(1.75rem, 6vw, 2.5rem);
+  }
+
+  .media-with-content {
+    gap: 2rem;
+  }
+}
+
+@media screen and (max-width: 989px) {
+  .ridgeway-usp-bar__item {
+    padding: 0.75rem 1rem;
+  }
 }
